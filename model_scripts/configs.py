@@ -1,0 +1,1 @@
+CACHE_DIR="/run/media/lemonpi3/5d774865-29a7-4faf-b54e-ec8e6bb836aa/HuggingFaceCaches/"

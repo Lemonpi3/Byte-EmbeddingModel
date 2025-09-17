@@ -1,0 +1,22 @@
+[project]
+name = "byte-embeddingmodel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.10.0",
+    "bitsandbytes>=0.47.0",
+    "datasets>=4.0.0",
+    "faiss-cpu>=1.12.0",
+    "flash-attn",
+    "ipykernel>=6.30.1",
+    "lightning[extra]>=2.5.3",
+    "mamba-ssm>=2.2.5",
+    "pymupdf>=1.26.3",
+    "scipy>=1.16.1",
+    "sentence-transformers>=5.1.0",
+    "tensorboard>=2.20.0",
+    "transformers>=4.55.2",
+    "xformers>=0.0.32.post2",
+]
